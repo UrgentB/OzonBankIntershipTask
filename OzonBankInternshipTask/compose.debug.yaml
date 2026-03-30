@@ -1,0 +1,46 @@
+# Please refer https://aka.ms/HTTPSinContainer on how to setup an https developer certificate for your ASP.NET Core service.
+
+services:
+  ozonbankinternshiptask:
+    image: ozonbankinternshiptask
+    container_name: cacheService
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+      args:
+        - configuration=Debug
+    ports:
+      - 5184:5184
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - M_BUS_ADDRESS=m_bus:{M_BUS_PORT}
+      - ConnectionStrings__PostgressConnection=Server=database;Database=${DB_NAME};Username=${DB_USER};Password=${DB_PASSWORD};Include Error Detail=True;
+    volumes:
+      - ~/.vsdbg:/remote_debugger:rw
+  m_bus:
+    image: apache/kafka:latest 
+    container_name: mBusMoq
+    networks:
+      - default
+    ports:
+      - {M_BUS_PORT}
+
+  database:
+    image: postgres:14
+    container_name: cacheService_db
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "5432:5432"
+    networks:
+      - default
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+networks:
+  default:
+    name: ch
+    driver: bridge
+

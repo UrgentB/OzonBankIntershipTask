@@ -1,0 +1,28 @@
+option csharp_namespace = "OzonBankInternshipTask";
+
+package ratio;
+
+import "google/protobuf/timestamp.proto";
+
+service RatioProvider{
+    rpc GetRatio (RatioRequest) return (RatioReply)
+}
+
+message RatioRequest{
+    google.protobuf.Timestamp PeriodBeginning = 1;
+    google.protobuf.Timestamp PeriodEnd = 2;
+    string ProductId = 3;
+    string DesignId = 4;
+}
+
+message RatioReply{
+    string Ratio = 1;
+    string Count = 2;
+}
+
+enum ReportStatus{
+    PENDING = 0;
+    DONE = 1;
+    NOT_FOUND = 2;
+    ERROR = 3;
+}
