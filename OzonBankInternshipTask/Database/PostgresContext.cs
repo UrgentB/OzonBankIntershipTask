@@ -16,11 +16,6 @@ public class PostgresContext : Microsoft.EntityFrameworkCore.DbContext
 
     public DbSet<RatioModel> Values {get;}
 
-    public string HashText(string? input)
-    {
-        throw new NotImplementedException();
-    }
-
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<RatioModel>(entity =>

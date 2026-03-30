@@ -13,7 +13,9 @@ services:
       - 5184:5184
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
-      - M_BUS_ADDRESS=m_bus:{M_BUS_PORT}
+      - Kafka__BootstrapServers=m_bus:{M_BUS_PORT}
+      - Kafka__GroupId=cache-ratio-group
+      - Kafka__Topic=ratio-reports
       - ConnectionStrings__PostgressConnection=Server=database;Database=${DB_NAME};Username=${DB_USER};Password=${DB_PASSWORD};Include Error Detail=True;
     volumes:
       - ~/.vsdbg:/remote_debugger:rw

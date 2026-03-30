@@ -17,7 +17,7 @@ message RatioRequest{
 
 message RatioReply{
     required ReportStatus status = 1;
-    optional int32 Ratio = 2;
+    optional double Ratio = 2;
     optional int32 Count = 3;
 }
 

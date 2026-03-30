@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OzonBankInternshipTask")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a53f0aefe653f8334351844b0e48279a9982f371")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c476ccd6cc9d4bd30757dfc906ce8e8afe049bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("OzonBankInternshipTask")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OzonBankInternshipTask")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
