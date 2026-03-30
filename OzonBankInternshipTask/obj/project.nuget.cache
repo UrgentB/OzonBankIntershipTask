@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "n6VyoMv4tsw=",
+  "dgSpecHash": "wavoKS8C5Jc=",
   "success": true,
-  "projectFilePath": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj",
+  "projectFilePath": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj",
   "expectedPackageFiles": [
     "/Users/aleksandrdobrodum/.nuget/packages/confluent.kafka/2.13.2/confluent.kafka.2.13.2.nupkg.sha512",
     "/Users/aleksandrdobrodum/.nuget/packages/google.protobuf/3.27.0/google.protobuf.3.27.0.nupkg.sha512",

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj": {}
+    "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj": {}
   },
   "projects": {
-    "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj": {
+    "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj",
+        "projectUniqueName": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj",
         "projectName": "OzonBankInternshipTask",
-        "projectPath": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj",
+        "projectPath": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/OzonBankInternshipTask.csproj",
         "packagesPath": "/Users/aleksandrdobrodum/.nuget/packages/",
-        "outputPath": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/obj/",
+        "outputPath": "/Users/aleksandrdobrodum/Yandex.Disk.localized/Учёба/Личное/Стажки/Ozon Bank/OzonBankInternshipTask/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/aleksandrdobrodum/.nuget/NuGet/NuGet.Config"

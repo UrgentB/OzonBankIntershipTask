@@ -14,7 +14,7 @@ if (builder.Environment.IsDevelopment())
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
-app.MapGrpcService<GreeterService>();
+//app.MapGrpcService<GreeterService>();
 if (builder.Environment.IsDevelopment())
 {
     app.MapGrpcReflectionService();

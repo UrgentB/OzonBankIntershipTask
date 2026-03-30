@@ -5,19 +5,20 @@ package ratio;
 import "google/protobuf/timestamp.proto";
 
 service RatioProvider{
-    rpc GetRatio (RatioRequest) return (RatioReply)
+    rpc GetRatio (RatioRequest) returns (RatioReply);
 }
 
 message RatioRequest{
-    google.protobuf.Timestamp PeriodBeginning = 1;
-    google.protobuf.Timestamp PeriodEnd = 2;
-    string ProductId = 3;
-    string DesignId = 4;
+    required google.protobuf.Timestamp PeriodBeginning = 1;
+    required google.protobuf.Timestamp PeriodEnd = 2;
+    required string ProductId = 3;
+    required string DesignId = 4;
 }
 
 message RatioReply{
-    string Ratio = 1;
-    string Count = 2;
+    required ReportStatus status = 1;
+    optional int32 Ratio = 2;
+    optional int32 Count = 3;
 }
 
 enum ReportStatus{
