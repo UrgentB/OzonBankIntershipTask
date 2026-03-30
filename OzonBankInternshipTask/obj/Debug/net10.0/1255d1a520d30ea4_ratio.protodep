@@ -1,3 +1,0 @@
-obj/Debug/net10.0/Ratio.cs \
-obj/Debug/net10.0/RatioGrpc.cs: /Users/aleksandrdobrodum/.nuget/packages/grpc.tools/2.64.0/build/native/include/google/protobuf/timestamp.proto\
- Protos/ratio.proto
