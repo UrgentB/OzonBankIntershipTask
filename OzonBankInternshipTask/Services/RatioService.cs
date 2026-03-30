@@ -13,19 +13,19 @@ public class RatioService(
     {
         try
         {
-
             var hash = HashHelper.ToSha256($"{request.PeriodBeginning}{request.PeriodEnd}{request.ProductId}{request.DesignId}");
-            
             var record = repository.GetByKey(hash);
             
             if (record == null)
             {
+                logger.LogInformation("Запрос не найден в базе данных");
                 return Task.FromResult(new RatioReply
                 {
                     Status = ReportStatus.NotFound
                 });
             }
             
+            logger.LogInformation($"Запрос найден со статусом: {record.Status}");
             return Task.FromResult(new RatioReply
             {
                 Status = record.Status,
@@ -33,17 +33,9 @@ public class RatioService(
                 Count = record.Status == ReportStatus.Done ? record.PayCount : 0
             });
         }
-        catch (InvalidOperationException)
-        {
-            logger.LogWarning("Запрос не найден");
-            return Task.FromResult(new RatioReply
-            {
-                Status = ReportStatus.NotFound
-            });
-        }
         catch (Exception ex)
         {
-            logger.LogError(ex, "Ошибка при обработке запроса");
+            logger.LogError(ex, "Неожиданная ошибка при обработке запроса");
             return Task.FromResult(new RatioReply
             {
                 Status = ReportStatus.Error

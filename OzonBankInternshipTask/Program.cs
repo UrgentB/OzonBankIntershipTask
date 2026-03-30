@@ -19,8 +19,7 @@ if (builder.Environment.IsDevelopment())
 
 // Настройка базы данных и репозитория
 builder.Services.AddDbContext<PostgresContext>();
-builder.Services.AddScoped<IRepository<RatioModel, byte[], 
-    (byte[] hash, Guid requestId), (Guid id, int ratio, int count)>, 
+builder.Services.AddScoped<IRepository<RatioModel, byte[], byte[], (byte[] hash, int ratio, int count)>, 
     RatioRepository>();
 builder.Services.AddScoped<RatioService>();
 
